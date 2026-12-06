@@ -51,3 +51,7 @@ python -m pytest -q tests
 ## Build and release
 
 The GitHub Actions workflow runs the tests, checks that the tag matches the version in `imcalfixer_core.py`, `installer/IMCalFixer.iss` and `docs/index.html`, then builds a standalone `IMCalFixer.exe` and an Inno Setup installer. Push a version tag such as `v1.4.0` to create a GitHub Release with both files attached.
+
+## Disclaimer
+
+AI tools were used in the development of IMCalFixer. The code has been audited manually and tested with real data for bugs and issues. As with any tool that modifies raw data, keep backups and verify results on copies of your data first.
