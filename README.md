@@ -24,7 +24,7 @@ It is a stopgap that lets downstream tools without support for TIMS calibration 
 - New command line: `python imcalfixer_core.py check|fix|revert PATH...`.
 - Automated tests run in CI and before every release build.
 
-## Safety
+## Instructions
 
 Close timsControl, DataAnalysis, MetaboScape, ProteoScape and other software using the data. Test on copied `.d` folders first, and prefer local copies over network shares, since SQLite locking on network file systems is unreliable. A timestamped backup is created immediately before each change. Backup deletion is permanent and only targets files beginning with `analysis.tdf.backup_`.
 
